@@ -1,0 +1,276 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Tiara Lutviany Prima Portfolio</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Portfolio of Tiara Lutviany Prima: administration, customer service, and collections.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700&display=swap">
+<style>
+/* Layout: fixed left column (name, contact), right column tells the career story, newest first. Marigold accent kept from the Indonesian version. */
+:root {
+  --bg: #F4F5F6;
+  --surface: #FFFFFF;
+  --fg: #15171A;
+  --muted: #5A6068;
+  --line: #DADDE1;
+  --accent: #F2A31B;
+  --accent-ink: #8A5600;
+  --on-accent: #15171A;
+  --font-display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --font-body: "DM Sans", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #111214; --surface: #1A1C1F; --fg: #EEEEEB; --muted: #A0A5AC; --line: #2C2F34;
+    --accent: #F2A31B; --accent-ink: #F4BB52; --on-accent: #15171A;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #111214; --surface: #1A1C1F; --fg: #EEEEEB; --muted: #A0A5AC; --line: #2C2F34;
+  --accent: #F2A31B; --accent-ink: #F4BB52; --on-accent: #15171A;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+  padding-inline: max(16px, env(safe-area-inset-left, 0px)) max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 40px 56px;
+}
+h1, h2, h3 { font-family: var(--font-display); text-wrap: balance; margin: 0; line-height: 1.1; }
+p { margin: 0; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+
+.wrap { max-width: 1080px; margin: 0 auto; display: grid; grid-template-columns: 1fr; gap: 40px; }
+.side { display: flex; flex-direction: column; gap: 24px; min-width: 0; }
+.main { display: flex; flex-direction: column; gap: 56px; min-width: 0; }
+
+.stripe { height: 10px; width: 100%; max-width: 320px; background: repeating-linear-gradient(90deg, var(--accent) 0 28px, var(--surface) 28px 56px); border: 1px solid var(--line); }
+
+.name { font-size: clamp(2.4rem, 7vw, 3.6rem); font-weight: 800; letter-spacing: -0.02em; }
+.role { color: var(--muted); font-size: 1.05rem; margin-top: 10px; max-width: 30ch; }
+
+.contact { display: flex; flex-direction: column; gap: 14px; font-size: 0.95rem; margin: 0; }
+.contact dt { font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+.contact dd { margin: 2px 0 0; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; overflow-wrap: anywhere; }
+.contact span.val { user-select: all; }
+.copy { font: inherit; font-size: 0.78rem; font-weight: 700; padding: 4px 10px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--fg); cursor: pointer; }
+.copy:hover { border-color: var(--accent); }
+
+.sec { display: flex; flex-direction: column; gap: 22px; }
+.sec > h2 { font-size: 0.78rem; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 700; color: var(--accent-ink); display: flex; align-items: center; gap: 14px; font-family: var(--font-body); }
+.sec > h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+
+.lead { font-family: var(--font-display); font-size: clamp(1.35rem, 3.4vw, 1.85rem); line-height: 1.3; font-weight: 500; letter-spacing: -0.01em; max-width: 34ch; text-wrap: pretty; }
+.lead b { font-weight: 800; box-shadow: inset 0 -0.38em 0 color-mix(in srgb, var(--accent) 55%, transparent); }
+.about { color: var(--muted); max-width: 62ch; }
+
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+.fact { background: var(--surface); border: 1px solid var(--line); padding: 16px; border-radius: 4px; }
+.fact strong { display: block; font-family: var(--font-display); font-size: 1.5rem; font-weight: 800; line-height: 1.1; }
+.fact span { font-size: 0.88rem; color: var(--muted); }
+
+.jobs { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0; border-left: 2px solid var(--line); margin-left: 6px; }
+.job { position: relative; padding: 0 0 36px 28px; min-width: 0; }
+.job:last-child { padding-bottom: 0; }
+.job::before { content: ""; position: absolute; left: -8px; top: 8px; width: 14px; height: 14px; border-radius: 50%; background: var(--bg); border: 3px solid var(--accent); }
+.job h3 { font-size: 1.35rem; font-weight: 700; }
+.job .org { color: var(--muted); margin-top: 2px; }
+.job .when { display: inline-block; margin-top: 10px; font-size: 0.82rem; font-weight: 700; padding: 3px 10px; border-radius: 999px; background: var(--surface); border: 1px solid var(--line); font-variant-numeric: tabular-nums; }
+.job ul { margin: 16px 0 0; padding-left: 1.1rem; display: flex; flex-direction: column; gap: 8px; max-width: 64ch; }
+.job li::marker { color: var(--accent); }
+
+.skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+.skill { background: var(--surface); border: 1px solid var(--line); border-radius: 4px; padding: 20px; min-width: 0; }
+.skill h3 { font-size: 1.1rem; font-weight: 700; margin-bottom: 12px; }
+.tags { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.tags li { font-size: 0.88rem; padding: 3px 10px; border-radius: 999px; border: 1px solid var(--line); }
+
+.langs { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; }
+.lang { border-top: 3px solid var(--accent); padding-top: 12px; }
+.lang strong { font-family: var(--font-display); font-size: 1.15rem; }
+.lang .lvl { color: var(--muted); font-size: 0.9rem; }
+.dots { display: flex; gap: 5px; margin-top: 8px; }
+.dots i { width: 14px; height: 6px; border-radius: 2px; background: var(--line); }
+.dots i.on { background: var(--accent); }
+
+.edu { display: grid; grid-template-columns: 1fr; gap: 28px; }
+.edu h3 { font-size: 1.2rem; font-weight: 700; }
+.edu .sub { color: var(--muted); margin-top: 2px; }
+.plain { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.plain li { display: grid; grid-template-columns: 3.2rem 1fr; gap: 8px; font-variant-numeric: tabular-nums; }
+.plain li b { color: var(--accent-ink); }
+.awards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+.awards li { background: var(--surface); border: 1px solid var(--line); border-radius: 4px; padding: 16px 18px; font-weight: 500; }
+
+.foot { color: var(--muted); font-size: 0.85rem; border-top: 1px solid var(--line); padding-top: 20px; }
+
+@media (min-width: 900px) {
+  .wrap { grid-template-columns: 320px 1fr; gap: 72px; }
+  .side { position: sticky; top: 40px; align-self: start; }
+  .edu { grid-template-columns: 1fr 1fr; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .copy, .fact, .skill { transition: border-color .15s ease; }
+}
+</style>
+
+<div class="wrap">
+  <aside class="side">
+    <div class="stripe" aria-hidden="true"></div>
+    <div>
+      <h1 class="name">Tiara Lutviany Prima</h1>
+      <p class="role">Administration, customer service, and collections.</p>
+    </div>
+    <dl class="contact" id="contact">
+      <div>
+        <dt>Email</dt>
+        <dd><span class="val">tiaralutviany@yahoo.com</span><button class="copy" type="button" data-copy="tiaralutviany@yahoo.com" id="copy-email">Copy</button></dd>
+      </div>
+      <div>
+        <dt>Phone / WhatsApp</dt>
+        <dd><span class="val">+62 857 7929 3118</span><button class="copy" type="button" data-copy="+62 857 7929 3118" id="copy-phone">Copy</button></dd>
+      </div>
+      <div>
+        <dt>Based in</dt>
+        <dd>Jakarta, Indonesia</dd>
+      </div>
+    </dl>
+  </aside>
+
+  <main class="main">
+    <section class="sec" aria-labelledby="h-summary">
+      <h2 id="h-summary">Summary</h2>
+      <p class="lead">I work in <b>administration</b> and <b>customer service</b>, with experience in telecommunications, retail, and consumer finance.</p>
+      <p class="about">I am used to managing data, documents, and reports, and to speaking directly with customers to resolve complaints and overdue payments. I work with a focus on efficiency, accuracy, and customer satisfaction, in Indonesian and English.</p>
+      <div class="facts">
+        <div class="fact"><strong>3 years 4 months</strong><span>in collections, July 2022 to November 2025</span></div>
+        <div class="fact"><strong>Bachelor's in HR Management</strong><span>STIE Dharma Bumiputera, 2021</span></div>
+        <div class="fact"><strong>3 languages</strong><span>Indonesian, English, and Korean</span></div>
+      </div>
+    </section>
+
+    <section class="sec" aria-labelledby="h-experience">
+      <h2 id="h-experience">Work experience</h2>
+      <ol class="jobs">
+        <li class="job">
+          <h3>Desk Collection Staff</h3>
+          <p class="org">PT Sunindo Kookmin Best Finance</p>
+          <span class="when">July 2022 – November 2025</span>
+          <ul>
+            <li>Contacted customers to remind them of payments coming due.</li>
+            <li>Compiled and managed billing data and payment history.</li>
+            <li>Negotiated settlement of overdue accounts with customers in line with company policy.</li>
+            <li>Coordinated with related teams to speed up the billing process.</li>
+            <li>Prepared daily and monthly reports to supervisors on billing status.</li>
+            <li>Resolved customer disputes and worked with related departments to close out unmatched or disputed accounts.</li>
+          </ul>
+        </li>
+        <li class="job">
+          <h3>Administration Staff</h3>
+          <p class="org">PT Nengcook Kulina Cantika</p>
+          <span class="when">December 2020 – July 2021</span>
+          <ul>
+            <li>Managed and organized company documents and archives.</li>
+            <li>Entered, checked, and updated administrative data.</li>
+            <li>Coordinated with the team to keep operations running smoothly.</li>
+            <li>Prepared reports and supported daily administrative activities.</li>
+          </ul>
+        </li>
+        <li class="job">
+          <h3>Customer Care Staff</h3>
+          <p class="org">PT Telkom Indonesia, Tbk</p>
+          <span class="when">March 2015 – May 2015</span>
+          <ul>
+            <li>Served customers and handled complaints with effective solutions.</li>
+            <li>Managed customer data and recorded service interactions.</li>
+            <li>Worked with the team to improve customer satisfaction.</li>
+          </ul>
+        </li>
+      </ol>
+    </section>
+
+    <section class="sec" aria-labelledby="h-skills">
+      <h2 id="h-skills">Skills</h2>
+      <div class="skills">
+        <div class="skill">
+          <h3>Technical &amp; administration</h3>
+          <ul class="tags"><li>Microsoft Office</li><li>Data &amp; document management</li><li>Information management</li><li>Office administration</li></ul>
+        </div>
+        <div class="skill">
+          <h3>Communication &amp; customer service</h3>
+          <ul class="tags"><li>Public speaking</li><li>Customer service</li><li>Negotiation &amp; billing</li><li>Report preparation</li></ul>
+        </div>
+        <div class="skill">
+          <h3>Management &amp; operations</h3>
+          <ul class="tags"><li>Time management</li><li>Teamwork</li><li>Problem solving</li><li>Improving work efficiency</li></ul>
+        </div>
+        <div class="skill">
+          <h3>Digital &amp; social media</h3>
+          <ul class="tags"><li>Social media management</li><li>Writing &amp; online communication</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" aria-labelledby="h-languages">
+      <h2 id="h-languages">Languages</h2>
+      <div class="langs">
+        <div class="lang"><strong>Indonesian</strong><div class="lvl">Fluent</div><div class="dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i></div></div>
+        <div class="lang"><strong>English</strong><div class="lvl">Intermediate</div><div class="dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></div></div>
+        <div class="lang"><strong>Korean</strong><div class="lvl">Intermediate</div><div class="dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></div></div>
+      </div>
+    </section>
+
+    <section class="sec" aria-labelledby="h-education">
+      <h2 id="h-education">Education</h2>
+      <div class="edu">
+        <div>
+          <h3>STIE Dharma Bumiputera</h3>
+          <p class="sub">Bachelor's degree in Human Resources Management, 2021</p>
+        </div>
+        <div>
+          <h3>Training</h3>
+          <ul class="plain" style="margin-top:10px">
+            <li><b>2013</b><span>Entrepreneurship Education and Business World Training</span></li>
+            <li><b>2014</b><span>Public Speaking Training for Teenagers</span></li>
+            <li><b>2014</b><span>Improving the Spirit of Discipline for Teenagers</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" aria-labelledby="h-awards">
+      <h2 id="h-awards">Awards, leadership &amp; certification</h2>
+      <ul class="awards">
+        <li>1st place in an English competition</li>
+        <li>Vice Chairman of BEM (student executive board) at my college</li>
+        <li>SPPI certification (collection)</li>
+      </ul>
+    </section>
+
+    <p class="foot">Want to work together or talk? Reach me by email or WhatsApp using the contact details above.</p>
+  </main>
+</div>
+
+<script>
+document.querySelectorAll('.copy').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var text = btn.getAttribute('data-copy');
+    var done = function () { var o = btn.textContent; btn.textContent = 'Copied'; setTimeout(function () { btn.textContent = o; }, 1500); };
+    var fallback = function () {
+      var span = btn.parentElement.querySelector('.val');
+      var r = document.createRange(); r.selectNodeContents(span);
+      var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+    };
+    try {
+      navigator.clipboard.writeText(text).then(done, fallback);
+    } catch (e) { fallback(); }
+  });
+});
+</script>
+
+</body></html>
